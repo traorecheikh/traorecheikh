@@ -13,12 +13,10 @@
 
 ---
 
-I write servers, agents and tooling, mostly in **Go** and **Rust**, and I run what I ship: Linux, Docker, VPS, backups, security.
-Before that, since 2016, I built Android ROMs, recoveries and kernels, which is where the low-level habits come from.
+I build backends and infrastructure in **Go** and **Rust**, and run them in production.
+Head of Information Systems at CPI. Founder of [@orvlabs](https://github.com/orvlabs). Android ROMs and kernels since 2016.
 
-Today I lead a team of 5 running the information system of a 75-user company, and I build products under [@orvlabs](https://github.com/orvlabs).
-
-## What I'm building
+## Projects
 
 | Project | Stack | What it is |
 |---|---|---|
@@ -47,8 +45,3 @@ Today I lead a team of 5 running the information system of a 75-user company, an
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Odoo](https://img.shields.io/badge/Odoo-714B67?style=flat-square&logo=odoo&logoColor=white)
 ![C/C++](https://img.shields.io/badge/C%2FC%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-
-## Elsewhere
-
-Most of my day-to-day work lives in private repos at [@orvlabs](https://github.com/orvlabs) and [@Compagnie-Prestige-Immobilier](https://github.com/Compagnie-Prestige-Immobilier), so the contribution graph shows more than the public repos do.
-Case studies, architecture and figures are on the [portfolio](https://cheikh-tidiane-portfolio.vercel.app/).
