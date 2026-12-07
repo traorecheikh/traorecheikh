@@ -2,7 +2,7 @@
 
 <p align="center">
   <b>Backend & infrastructure engineer · Go and Rust</b><br>
-  Head of Information Systems at CPI · Dakar, Senegal
+  Head of Information Systems at CPI · Founder of <a href="https://github.com/orvlabs">orvlabs</a> · Dakar
 </p>
 
 <p align="center">
@@ -11,24 +11,19 @@
   <a href="mailto:traorecheikht@gmail.com"><img src="https://img.shields.io/badge/Email-444?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
----
-
-I build backends and infrastructure in **Go** and **Rust**, and run them in production.
-Head of Information Systems at CPI. Founder of [@orvlabs](https://github.com/orvlabs). Android ROMs and kernels since 2016.
-
 ## Projects
 
-| Project | Stack | What it is |
+| Project | Stack | |
 |---|---|---|
-| [**Helm**](https://github.com/traorecheikh/helm) | Rust · Kotlin | An Android cockpit for your VPS: Dokploy, Coolify or a bare server. Deploys, logs, live attack probes, bans, audits. |
-| [**Iris**](https://iris.orvlabs.com) | Go · PostgreSQL | Transactional email API for Senegal. SDKs: [iris-go](https://github.com/orvlabs/iris-go), [iris-js](https://github.com/orvlabs/iris-js). |
-| [**221**](https://221.orvlabs.com) | Go · PostgreSQL | Developer hub for Senegal: reference data, webhooks and 221 Pay (Wave, Orange Money). SDKs in [TS](https://github.com/orvlabs/221-sdk-ts), [Python](https://github.com/orvlabs/221-sdk-python), [Dart](https://github.com/orvlabs/221-sdk-dart). |
+| [**Helm**](https://github.com/traorecheikh/helm) | Rust · Kotlin | Android app to run a VPS: deploys, logs, intrusion blocking. Works with Dokploy, Coolify or a bare server. |
+| [**Iris**](https://iris.orvlabs.com) | Go · PostgreSQL | Transactional email API for Senegal. SDKs: [Go](https://github.com/orvlabs/iris-go), [TS](https://github.com/orvlabs/iris-js). |
+| [**221**](https://221.orvlabs.com) | Go · PostgreSQL | Senegal data API and payments with Wave and Orange Money. SDKs: [TS](https://github.com/orvlabs/221-sdk-ts), [Python](https://github.com/orvlabs/221-sdk-python), [Dart](https://github.com/orvlabs/221-sdk-dart). |
 | [**Minute**](https://minute.orvlabs.com) | Go · TypeScript | Voice pre-screening for hiring. |
-| **Kairo** | Go | An agent that picks up support tickets, fixes them and opens pull requests. |
+| **Kairo** | Go | Agent that fixes support tickets and opens the pull request. |
 
 ## Stack
 
-**Main:**
+**Daily:**
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
 ![Rust](https://img.shields.io/badge/Rust-000?style=flat-square&logo=rust&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
@@ -36,7 +31,7 @@ Head of Information Systems at CPI. Founder of [@orvlabs](https://github.com/orv
 ![Linux](https://img.shields.io/badge/Linux-333?style=flat-square&logo=linux&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
-**Also:**
+**Also used:**
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Vue](https://img.shields.io/badge/Vue-35495E?style=flat-square&logo=vuedotjs&logoColor=4FC08D)
